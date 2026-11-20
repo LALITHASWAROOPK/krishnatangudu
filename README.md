@@ -19,7 +19,7 @@ My SAP HANA experience also informs the questions I explore on Snowflake: how to
 
 ## Community Contributions
 
-- **Technical writing:** [25 articles on DEV](https://dev.to/swaroop_krishna_e2f4b83b2) on Snowflake, AI agents, data engineering and platform interoperability, sharing implementation lessons, tradeoffs and failure modes. Count updated November 9, 2026.
+- **Technical writing:** [26 published articles on DEV](https://dev.to/swaroop_krishna_e2f4b83b2) on Snowflake, AI agents, data engineering and platform interoperability, sharing implementation lessons, tradeoffs and failure modes. Count verified November 19, 2026; unpublished drafts are excluded.
 - **Data Platform Field Notes:** [8 newsletter editions](https://www.linkedin.com/newsletters/data-platform-field-notes-7465407764811452416/) and **860 subscribers** as of November 8, 2026.
 - **Community answers:** My [SAP Community archive](https://community.sap.com/t5/user/viewprofilepage/user-id/182302) records contributions dating back to 2010: **1,489 posts, 143 solutions and 385 likes received**, checked November 9, 2026. These totals include discussions and answers, not just articles; the migrated profile is displayed as `former_member182302`.
 - **Speaking and event organization:** Organizer and speaker at SAP Inside Track Chennai 2014; awarded **Top Speaker (1st Prize)** at both Chennai (July 2014) and Hyderabad (September 2014). [Chennai event account](https://community.sap.com/t5/technology-blog-posts-by-members/sap-inside-track-chennai-2014-from-an-scn-fan-perspective/ba-p/13107742).
@@ -62,6 +62,7 @@ These are starting points for readers who want to understand how I investigate p
 
 
 ### Snowflake Deep Dives
+- [Your Cloud Data Platform POC Has an Expiry Date](https://dev.to/swaroop_krishna_e2f4b83b2/your-cloud-data-platform-poc-has-an-expiry-date-3nnd)
 - [Same Shared Data. Different Answers. The Snowflake Timezone Trap](https://dev.to/swaroop_krishna_e2f4b83b2/same-shared-data-different-answers-the-snowflake-timezone-trap-20gd)
 - [Evaluating Adaptive Warehouses for ETL: Why We Reverted to Standard](https://dev.to/swaroop_krishna_e2f4b83b2/evaluating-adaptive-warehouses-for-etl-why-we-reverted-to-standard-239f)
 - [How a Simple Warehouse Resize Saved Us 11% in Daily Credits While Boosting Performance](https://dev.to/swaroop_krishna_e2f4b83b2/how-a-simple-warehouse-resize-saved-us-11-in-daily-credits-while-boosting-performance-2753)
@@ -88,6 +89,8 @@ These are starting points for readers who want to understand how I investigate p
 - [From One Agent to Many: Building a Multi-Agent Team for Snowflake Administration (Part 2)](https://dev.to/swaroop_krishna_e2f4b83b2/from-one-agent-to-many-building-a-multi-agent-team-for-snowflake-administration-part-2-379d)
 
 ### Microsoft Fabric & Power BI
+- [The Replication Worked. The Cutover Didn’t. — Snowflake to Fabric, Part 4](https://dev.to/swaroop_krishna_e2f4b83b2/the-replication-worked-the-cutover-didnt-snowflake-to-fabric-part-4-353d)
+- [Mirroring Snowflake Iceberg into Microsoft Fabric: The Gotchas - Part 1:](https://dev.to/swaroop_krishna_e2f4b83b2/what-i-learned-running-snowflake-iceberg-mirroring-in-microsoft-fabric-and-debugging-real-1151)
 - [When Zero-Copy and Mirroring Clash: An Iceberg Metadata Gotcha — Part 3](https://dev.to/swaroop_krishna_e2f4b83b2/when-zero-copy-and-mirroring-clash-an-iceberg-metadata-gotcha-part-3-de3)
 - [Mirroring Snowflake Iceberg into Microsoft Fabric: The Gotchas — Part 2](https://dev.to/swaroop_krishna_e2f4b83b2/snowflake-iceberg-fabric-what-we-tried-what-support-confirmed-and-what-comes-next-ie0)
 - [Setting up Snowflake–Power BI Connectivity with Azure AD SSO and Auto-Provisioning](https://dev.to/swaroop_krishna_e2f4b83b2/setting-up-snowflake-power-bi-connectivity-with-azure-ad-sso-and-auto-provisioning-1gda)
@@ -137,3 +140,4 @@ I am a **Cloud Data, AI & Analytics Architect at Agilent Technologies**, based i
 I'm interested in sharing implementation experiences, contributing technical walkthroughs, speaking about data-platform lessons and helping others build reliable systems on Snowflake.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/krishna-tangudu-1a961319/) · [Read the newsletter](https://www.linkedin.com/newsletters/data-platform-field-notes-7465407764811452416/) · [Explore my repositories](https://github.com/LALITHASWAROOPK)
+
