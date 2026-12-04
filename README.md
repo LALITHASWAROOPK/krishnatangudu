@@ -19,7 +19,7 @@ My SAP HANA experience also informs the questions I explore on Snowflake: how to
 
 ## Community Contributions
 
-- **Technical writing:** [26 published articles on DEV](https://dev.to/swaroop_krishna_e2f4b83b2) on Snowflake, AI agents, data engineering and platform interoperability, sharing implementation lessons, tradeoffs and failure modes. Count verified November 19, 2026; unpublished drafts are excluded.
+- **Technical writing:** [29 published articles on DEV](https://dev.to/swaroop_krishna_e2f4b83b2) on Snowflake, AI agents, data engineering and platform interoperability, sharing implementation lessons, tradeoffs and failure modes. Count verified December 3, 2026; unpublished drafts are excluded.
 - **Data Platform Field Notes:** [8 newsletter editions](https://www.linkedin.com/newsletters/data-platform-field-notes-7465407764811452416/) and **860 subscribers** as of November 8, 2026.
 - **Community answers:** My [SAP Community archive](https://community.sap.com/t5/user/viewprofilepage/user-id/182302) records contributions dating back to 2010: **1,489 posts, 143 solutions and 385 likes received**, checked November 9, 2026. These totals include discussions and answers, not just articles; the migrated profile is displayed as `former_member182302`.
 - **Speaking and event organization:** Organizer and speaker at SAP Inside Track Chennai 2014; awarded **Top Speaker (1st Prize)** at both Chennai (July 2014) and Hyderabad (September 2014). [Chennai event account](https://community.sap.com/t5/technology-blog-posts-by-members/sap-inside-track-chennai-2014-from-an-scn-fan-perspective/ba-p/13107742).
@@ -51,53 +51,56 @@ The repository includes the implementation, demo, architecture and evaluations, 
 
 These are starting points for readers who want to understand how I investigate problems and share usable lessons:
 
-- **Performance and cost:** [How a Simple Warehouse Resize Saved Us 11% in Daily Credits While Boosting Performance](https://dev.to/swaroop_krishna_e2f4b83b2/how-a-simple-warehouse-resize-saved-us-11-in-daily-credits-while-boosting-performance-2753).
-- **Honest platform evaluation:** [Evaluating Adaptive Warehouses for ETL: Why We Reverted to Standard](https://dev.to/swaroop_krishna_e2f4b83b2/evaluating-adaptive-warehouses-for-etl-why-we-reverted-to-standard-239f).
-- **Agent reliability:** [My Snowflake Agent Was Wrong. So Was My Evaluation.](https://dev.to/swaroop_krishna_e2f4b83b2/my-snowflake-agent-was-wrong-so-was-my-evaluation-1b46).
-- **Interoperability:** [When Zero-Copy and Mirroring Clash: An Iceberg Metadata Gotcha](https://dev.to/swaroop_krishna_e2f4b83b2/when-zero-copy-and-mirroring-clash-an-iceberg-metadata-gotcha-part-3-de3).
-- **Business meaning:** [Moving Data Is Easier Than Moving Knowledge](https://dev.to/swaroop_krishna_e2f4b83b2/moving-data-is-easier-than-moving-knowledge-2co4).
+- **Performance and cost:** [Snowflake Warehouse Sizing: How a Resize Saved Us 11% in Daily Credits](https://dev.to/swaroop_krishna_e2f4b83b2/how-a-simple-warehouse-resize-saved-us-11-in-daily-credits-while-boosting-performance-2753).
+- **Honest platform evaluation:** [Snowflake Adaptive Warehouses for ETL: Why We Reverted to Standard](https://dev.to/swaroop_krishna_e2f4b83b2/evaluating-adaptive-warehouses-for-etl-why-we-reverted-to-standard-239f).
+- **Agent reliability:** [Snowflake AI Agent Evaluation: My Agent Was Wrong. So Was My Evaluation.](https://dev.to/swaroop_krishna_e2f4b83b2/my-snowflake-agent-was-wrong-so-was-my-evaluation-1b46).
+- **Interoperability:** [Snowflake Meets Microsoft Fabric: When Zero-Copy and Mirroring Clash — Part 3](https://dev.to/swaroop_krishna_e2f4b83b2/when-zero-copy-and-mirroring-clash-an-iceberg-metadata-gotcha-part-3-de3).
+- **Business meaning:** [SAP HANA Migration with Snowflake Cortex Agents: Recovering Business Logic — Part 1](https://dev.to/swaroop_krishna_e2f4b83b2/moving-data-is-easier-than-moving-knowledge-2co4).
 
 <details>
 <summary>Explore more technical articles and series</summary>
 
 
-### Snowflake Deep Dives
-- [Your Cloud Data Platform POC Has an Expiry Date](https://dev.to/swaroop_krishna_e2f4b83b2/your-cloud-data-platform-poc-has-an-expiry-date-3nnd)
-- [Same Shared Data. Different Answers. The Snowflake Timezone Trap](https://dev.to/swaroop_krishna_e2f4b83b2/same-shared-data-different-answers-the-snowflake-timezone-trap-20gd)
-- [Evaluating Adaptive Warehouses for ETL: Why We Reverted to Standard](https://dev.to/swaroop_krishna_e2f4b83b2/evaluating-adaptive-warehouses-for-etl-why-we-reverted-to-standard-239f)
-- [How a Simple Warehouse Resize Saved Us 11% in Daily Credits While Boosting Performance](https://dev.to/swaroop_krishna_e2f4b83b2/how-a-simple-warehouse-resize-saved-us-11-in-daily-credits-while-boosting-performance-2753)
-- [From Glue to Horizon: Our Real Journey Building an Iceberg Lakehouse on Snowflake](https://dev.to/swaroop_krishna_e2f4b83b2/iceberg-lakehouse-on-snowflake-journey-3ln4)
-- [Understanding Snowflake Virtual Warehouses](https://dev.to/swaroop_krishna_e2f4b83b2/understanding-snowflake-virtual-warehouses-4p5l)
-- [How Snowflake's RELY Constraint Supercharges Your Star-Schema Queries](https://dev.to/swaroop_krishna_e2f4b83b2/how-snowflakes-rely-constraint-supercharges-your-star-schema-queries-3n4f)
+### Snowflake Performance, Cost & Architecture
+- [Snowflake vs Databricks: Why Your Data Platform POC Needs Revalidation](https://dev.to/swaroop_krishna_e2f4b83b2/your-cloud-data-platform-poc-has-an-expiry-date-3nnd)
+- [Snowflake Timezone Pitfalls: Why Shared Data Queries Return Different Results](https://dev.to/swaroop_krishna_e2f4b83b2/same-shared-data-different-answers-the-snowflake-timezone-trap-20gd)
+- [Snowflake Adaptive Warehouses for ETL: Why We Reverted to Standard](https://dev.to/swaroop_krishna_e2f4b83b2/evaluating-adaptive-warehouses-for-etl-why-we-reverted-to-standard-239f)
+- [Snowflake Warehouse Sizing: How a Resize Saved Us 11% in Daily Credits](https://dev.to/swaroop_krishna_e2f4b83b2/how-a-simple-warehouse-resize-saved-us-11-in-daily-credits-while-boosting-performance-2753)
+- [Snowflake Iceberg Lakehouse: Our Journey from AWS Glue to Horizon Catalog](https://dev.to/swaroop_krishna_e2f4b83b2/iceberg-lakehouse-on-snowflake-journey-3ln4)
+- [Snowflake Virtual Warehouses: Sizing, Auto-Suspend and Cost Control](https://dev.to/swaroop_krishna_e2f4b83b2/understanding-snowflake-virtual-warehouses-4p5l)
+- [Snowflake Query Optimization: Join Elimination with RELY Constraints](https://dev.to/swaroop_krishna_e2f4b83b2/how-snowflakes-rely-constraint-supercharges-your-star-schema-queries-3n4f)
 
-### Advanced Database Cloning & Administration
-- [Part 1: Understanding Snowflake Cloning and why we need Clone++](https://dev.to/swaroop_krishna_e2f4b83b2/part-1-understanding-snowflake-cloning-and-why-we-need-clone-4flk)
-- [Part 2: Snowflake Clone++: Repointing Database References and Recreating Streams](https://dev.to/swaroop_krishna_e2f4b83b2/part-2-snowflake-clone-repointing-database-references-and-recreating-streams-3f60)
-- [Part 3: Solving Permissions and RBAC in Cloned Databases](https://dev.to/swaroop_krishna_e2f4b83b2/part-3-solving-permissions-and-rbac-in-cloned-databases-mo9)
-- [Part 4: Clone++ Parallelization and Production Features](https://dev.to/swaroop_krishna_e2f4b83b2/part-4-parallelization-and-production-features-3b3d)
+### Snowflake Zero-Copy Cloning & Administration
+- [Snowflake Zero-Copy Cloning: Production Gotchas and Why We Built Clone++ — Part 1](https://dev.to/swaroop_krishna_e2f4b83b2/part-1-understanding-snowflake-cloning-and-why-we-need-clone-4flk)
+- [Snowflake Zero-Copy Cloning: Fixing Database References and Recreating Streams — Part 2](https://dev.to/swaroop_krishna_e2f4b83b2/part-2-snowflake-clone-repointing-database-references-and-recreating-streams-3f60)
+- [Snowflake Zero-Copy Cloning: Handling Permissions and RBAC — Part 3](https://dev.to/swaroop_krishna_e2f4b83b2/part-3-solving-permissions-and-rbac-in-cloned-databases-mo9)
+- [Snowflake Zero-Copy Cloning: Parallelization and Recovery — Part 4](https://dev.to/swaroop_krishna_e2f4b83b2/part-4-parallelization-and-production-features-3b3d)
 
 ### Salesforce & Snowflake Integration
 - [Salesforce to Snowflake, With Less Friction: Zero-Copy V2 in Practice](https://dev.to/swaroop_krishna_e2f4b83b2/salesforce-to-snowflake-with-less-friction-zero-copy-v2-in-practice-4435)
-- [Part 1: Zero-Copy Sharing – Salesforce Snowflake for Analytics](https://dev.to/swaroop_krishna_e2f4b83b2/part-1-zero-copy-sharing-salesforce-snowflake-for-analytics-4f0j)
-- [Part 2: Zero-Copy Data Federation - Snowflake Customer 360 Data to Salesforce Sales Reps](https://dev.to/swaroop_krishna_e2f4b83b2/part-2-reverse-zero-copy-activating-customer-360-in-salesforce-3c2b)
+- [Snowflake–Salesforce Zero-Copy: Sharing Salesforce Data for Analytics — Part 1](https://dev.to/swaroop_krishna_e2f4b83b2/part-1-zero-copy-sharing-salesforce-snowflake-for-analytics-4f0j)
+- [Snowflake–Salesforce Zero-Copy: Bringing Customer 360 Data to Sales Reps — Part 2](https://dev.to/swaroop_krishna_e2f4b83b2/part-2-reverse-zero-copy-activating-customer-360-in-salesforce-3c2b)
 
 ### AI & Snowflake Agents
-- [My Snowflake Agent Was Wrong. So Was My Evaluation.](https://dev.to/swaroop_krishna_e2f4b83b2/my-snowflake-agent-was-wrong-so-was-my-evaluation-1b46)
-- [Natural Language Is the Interface, Not the Semantic Layer](https://dev.to/swaroop_krishna_e2f4b83b2/natural-language-is-the-interface-not-the-semantic-layer-ce9)
-- [From Optimization to Protection: Adding a Security and Governance Agent to Your Snowflake Multi-Agent Team (Part 3)](https://dev.to/swaroop_krishna_e2f4b83b2/from-optimization-to-protection-adding-a-security-and-governance-agent-to-your-snowflake-369f)
-- [Ask Your Snowflake Account Anything — Build an AI Admin Agent with Cortex + GitHub Copilot (Part 1)](https://dev.to/swaroop_krishna_e2f4b83b2/ask-your-snowflake-account-anything-build-an-ai-admin-agent-with-cortex-github-copilot-1mk6)
-- [From One Agent to Many: Building a Multi-Agent Team for Snowflake Administration (Part 2)](https://dev.to/swaroop_krishna_e2f4b83b2/from-one-agent-to-many-building-a-multi-agent-team-for-snowflake-administration-part-2-379d)
+- [Snowflake Decision for AI Agents: Checking What the Agent Reviewed](https://dev.to/swaroop_krishna_e2f4b83b2/i-added-snowflake-decision-to-my-agent-then-i-checked-what-it-reviewed-gc1)
+- [Snowflake AI Agent Evaluation: My Agent Was Wrong. So Was My Evaluation.](https://dev.to/swaroop_krishna_e2f4b83b2/my-snowflake-agent-was-wrong-so-was-my-evaluation-1b46)
+- [AI Data Agents and Semantic Layers: Why Natural Language Isn’t Enough — Part 2](https://dev.to/swaroop_krishna_e2f4b83b2/natural-language-is-the-interface-not-the-semantic-layer-ce9)
+- [AI-Powered Snowflake Administration: Adding a Security and Governance Agent — Part 3](https://dev.to/swaroop_krishna_e2f4b83b2/from-optimization-to-protection-adding-a-security-and-governance-agent-to-your-snowflake-369f)
+- [AI-Powered Snowflake Administration: Build an Agent with Cortex and GitHub Copilot — Part 1](https://dev.to/swaroop_krishna_e2f4b83b2/ask-your-snowflake-account-anything-build-an-ai-admin-agent-with-cortex-github-copilot-1mk6)
+- [AI-Powered Snowflake Administration: From One Agent to a Multi-Agent Team — Part 2](https://dev.to/swaroop_krishna_e2f4b83b2/from-one-agent-to-many-building-a-multi-agent-team-for-snowflake-administration-part-2-379d)
 
 ### Microsoft Fabric & Power BI
-- [The Replication Worked. The Cutover Didn’t. — Snowflake to Fabric, Part 4](https://dev.to/swaroop_krishna_e2f4b83b2/the-replication-worked-the-cutover-didnt-snowflake-to-fabric-part-4-353d)
-- [Mirroring Snowflake Iceberg into Microsoft Fabric: The Gotchas - Part 1:](https://dev.to/swaroop_krishna_e2f4b83b2/what-i-learned-running-snowflake-iceberg-mirroring-in-microsoft-fabric-and-debugging-real-1151)
-- [When Zero-Copy and Mirroring Clash: An Iceberg Metadata Gotcha — Part 3](https://dev.to/swaroop_krishna_e2f4b83b2/when-zero-copy-and-mirroring-clash-an-iceberg-metadata-gotcha-part-3-de3)
-- [Mirroring Snowflake Iceberg into Microsoft Fabric: The Gotchas — Part 2](https://dev.to/swaroop_krishna_e2f4b83b2/snowflake-iceberg-fabric-what-we-tried-what-support-confirmed-and-what-comes-next-ie0)
 - [Setting up Snowflake–Power BI Connectivity with Azure AD SSO and Auto-Provisioning](https://dev.to/swaroop_krishna_e2f4b83b2/setting-up-snowflake-power-bi-connectivity-with-azure-ad-sso-and-auto-provisioning-1gda)
+- [Snowflake Meets Microsoft Fabric: Iceberg Mirroring Gotchas — Part 1](https://dev.to/swaroop_krishna_e2f4b83b2/what-i-learned-running-snowflake-iceberg-mirroring-in-microsoft-fabric-and-debugging-real-1151)
+- [Snowflake Meets Microsoft Fabric: What We Tried and What Support Confirmed — Part 2](https://dev.to/swaroop_krishna_e2f4b83b2/snowflake-iceberg-fabric-what-we-tried-what-support-confirmed-and-what-comes-next-ie0)
+- [Snowflake Meets Microsoft Fabric: When Zero-Copy and Mirroring Clash — Part 3](https://dev.to/swaroop_krishna_e2f4b83b2/when-zero-copy-and-mirroring-clash-an-iceberg-metadata-gotcha-part-3-de3)
+- [Snowflake Meets Microsoft Fabric: The Replication Worked. The Cutover Didn’t. — Part 4](https://dev.to/swaroop_krishna_e2f4b83b2/the-replication-worked-the-cutover-didnt-snowflake-to-fabric-part-4-353d)
+- [Snowflake Meets Microsoft Fabric: Another Shortcut Didn’t Move the Data. So We Did. — Part 5](https://dev.to/swaroop_krishna_e2f4b83b2/another-shortcut-didnt-move-the-data-so-we-did-snowflake-to-fabric-part-5-1nko)
+- [Snowflake Meets Microsoft Fabric: Two Routes Worked. The Read Costs Changed My View. — Part 6](https://dev.to/swaroop_krishna_e2f4b83b2/snowflake-to-fabric-two-routes-worked-the-read-costs-changed-my-view-part-6-21jc)
 
 ### Preserving Business Meaning During Modernization
-- [Leaving SAP HANA? Understand What You’re Taking With You.](https://dev.to/swaroop_krishna_e2f4b83b2/leaving-sap-hana-understand-what-youre-taking-with-you-5h70)
-- [Moving Data Is Easier Than Moving Knowledge](https://dev.to/swaroop_krishna_e2f4b83b2/moving-data-is-easier-than-moving-knowledge-2co4)
+- [SAP HANA Migration: Understanding Business Logic with AI Data Agents](https://dev.to/swaroop_krishna_e2f4b83b2/leaving-sap-hana-understand-what-youre-taking-with-you-5h70)
+- [SAP HANA Migration with Snowflake Cortex Agents: Recovering Business Logic — Part 1](https://dev.to/swaroop_krishna_e2f4b83b2/moving-data-is-easier-than-moving-knowledge-2co4)
 
 ### SAP HANA Technical Content (SAP Community / SCN)
 
